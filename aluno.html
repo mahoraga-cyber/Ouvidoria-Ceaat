@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Ouvidoria - Aluno</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Formulário - Aluno</h1>
+  <form action="salvar.php" method="POST">
+    <input type="hidden" name="tipo_usuario" value="aluno">
+    
+    <label>Nome:</label>
+    <input type="text" name="nome" required><br>
+
+    <label>Email:</label>
+    <input type="email" name="email"><br>
+
+    <label>Mensagem:</label><br>
+    <textarea name="mensagem" required></textarea><br>
+
+    <button type="submit">Enviar</button>
+  </form>
+</body>
+</html>
